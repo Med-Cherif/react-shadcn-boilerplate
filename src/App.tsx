@@ -1,9 +1,20 @@
-export function App() {
-  return (
-    <div className="flex items-center justify-center min-h-screen">
-      <div className="font-medium">Hello World</div>
-    </div>
-  )
-}
+import { Route, Routes } from "react-router";
+import MainLayout from "./shared/layouts/main-layout/MainLayout";
+import ButtonExample from "./modules/demos/pages/ButtonDemo";
+import DataTableDemo from "./modules/demos/pages/DataTableDemo";
 
-export default App
+export const App = () => {
+  return (
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route index element={<h1>Hello World</h1>} />
+        <Route path="components">
+          <Route path="button" element={<ButtonExample />} />
+          <Route path="data-table" element={<DataTableDemo />} />
+        </Route>
+      </Route>
+    </Routes>
+  );
+};
+
+export default App;
