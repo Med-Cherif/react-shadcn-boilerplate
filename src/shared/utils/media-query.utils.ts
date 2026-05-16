@@ -1,5 +1,5 @@
 import { breakpoints } from "../data/breakpoints.data";
-import type { BreakpointKey } from "../types/breakpoint";
+import type { BreakpointKey } from "../types/breakpoint.types";
 
 export const getMediaQueryMatches = (q: string): boolean => {
   if (typeof window !== "undefined") {

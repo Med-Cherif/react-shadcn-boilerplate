@@ -1,4 +1,4 @@
-import type { BreakpointKey } from "../types/breakpoint";
+import type { BreakpointKey } from "../types/breakpoint.types";
 
 export const breakpoints: Record<BreakpointKey, number> = {
   sm: 640,

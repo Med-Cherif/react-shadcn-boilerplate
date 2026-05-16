@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { parse, format, isValid } from "date-fns";
-import type { SearchStorageAdapter } from "../types/search.d";
+import type { SearchStorageAdapter } from "../types/search.types";
 import { createSearchParamsAdapter } from "../adapters/search-params.adapter";
 import { useDebounce } from "./use-debounce.hooks";
 

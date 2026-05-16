@@ -22,10 +22,10 @@ const buttonVariants = cva(
         link: "underline",
         outline: "",
         ghost: "",
-        // muted: "bg-muted text-muted-foreground",
+        muted: "bg-muted text-muted-foreground",
       },
       size: {
-        sm: "h-8 px-3 py-2 text-xs gap-1 [&_svg:not([class*='size-'])]:size-4",
+        sm: "h-8 px-3 py-2 text-xs gap-1 [&_svg:not([class*='size-'])]:size-3",
         md: "h-10 px-4 py-2 text-sm gap-1.5 [&_svg:not([class*='size-'])]:size-4",
         lg: "h-12 px-5 py-3 text-base gap-2 [&_svg:not([class*='size-'])]:size-4",
 

@@ -1,4 +1,4 @@
-import type { SearchStorageAdapter } from "../types/search.d";
+import type { SearchStorageAdapter } from "../types/search.types";
 
 export const createSearchParamsAdapter = (
   mode: "replace" | "push" = "replace",

@@ -9,7 +9,7 @@ import {
   LuType,
   LuRuler,
 } from "react-icons/lu";
-import type { NavLinksGroup } from "../types/nav";
+import type { NavLinksGroup } from "../types/nav.types";
 import { pathnames } from "./pathnames.data";
 
 export const navLinksGroups: NavLinksGroup[] = [
